@@ -1,0 +1,15 @@
+Content-Length: 0
+Server: Varnish
+Retry-After: 0
+Location: https://www.bbc.com/search?q=Sanci%C3%B3n+Propia&edgeauth=eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJrZXkiOiAiZmFzdGx5LXVyaS10b2tlbi0xIiwiZXhwIjogMTc2MjYwOTMxMSwibmJmIjogMTc2MjYwODk1MSwicmVxdWVzdHVyaSI6ICIlMkZzZWFyY2glM0ZxJTNEU2FuY2klMjVDMyUyNUIzbiUyQlByb3BpYSJ9.ERLUNpITF55dG502WyvUvTsXfCRqlNOCzB72MIZ6jaI
+Cache-Control: public, max-age=60
+Accept-Ranges: bytes
+Date: Sat, 08 Nov 2025 13:36:51 GMT
+Via: 1.1 varnish
+X-Fastly-Cache-Status: HIT-SYNTH
+X-Served-By: cache-fra-etou8220122-FRA
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1762609012.824884,VS0,VE9
+X-Fastly-Pre-Flight-Cache: MISS, HIT
+X-Fastly-Pre-Flight-Cache-Status: HIT-CLUSTER

@@ -1,0 +1,14 @@
+Content-Type: text/html; charset=UTF-8
+Date: Sat, 08 Nov 2025 13:35:14 GMT
+Cache-Control: max-age=120, public
+Accept-Ranges: bytes
+X-Frame-Options: sameorigin
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Encoding: gzip
+Vary: User-Agent,Accept-Encoding
+X-Cache: Hit from cloudfront
+Via: 1.1 f41382f4643bb2b168e6cc2d2a1fca82.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: DUS51-P3
+Alt-Svc: h3=":443"; ma=86400
+X-Amz-Cf-Id: 4stLPlG4B2vatYiIajTd0Vw8fVsZt7CKubDq6Doauj5WP2HyIAmKww==
+Age: 110

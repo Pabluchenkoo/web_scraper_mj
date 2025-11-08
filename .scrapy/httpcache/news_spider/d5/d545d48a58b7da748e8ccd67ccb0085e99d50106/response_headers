@@ -1,0 +1,38 @@
+Content-Length: 28326
+Content-Type: text/html; charset=utf-8
+Belfrage-Cache-Status: MISS
+Bid: bruce
+Brequestid: d8f3c5d52b1745e3a6b4003671426525
+Bsig: 337618a7c7a7e25cc6860b3dfbceece9
+Cache-Control: public, stale-if-error=90, stale-while-revalidate=30, max-age=30
+Content-Encoding: gzip
+Etag: "m20ivjk2cd2viy"
+Referrer-Policy: no-referrer-when-downgrade
+Req-Svc-Chain: FASTLY,GTM,BELFRAGE,BBCX
+Via: 1.1 BBC-GTM, 1.1 Belfrage, 1.1 varnish
+X-Content-Type-Options: nosniff
+X-Correlation-Id: 4f5e7183-c102-4249-bdc4-484854f2731e
+X-Envoy-Upstream-Service-Time: 268
+X-Frame-Options: SAMEORIGIN
+Origin-Agent-Cluster: ?0
+Nel: {"report_to":"default","max_age":2592000,"include_subdomains":true,"failure_fraction":0.25}
+X-Bbc-Edge-Cache-Status: MISS
+X-Bbc-Origin-Response-Status: 200
+Report-To: {"group":"default","max_age":2592000,"endpoints":[{"url":"https://default.bbc-reporting-api.app/report-endpoint","priority":1}],"include_subdomains":true}
+Server: BBC-GTM
+Strict-Transport-Security: max-age=31536000; preload
+X-Robots-Tag: bingbot: noarchive
+Fastly-Restarts: 1
+Accept-Ranges: bytes
+Date: Sat, 08 Nov 2025 13:36:52 GMT
+X-Fastly-Cache-Status: HIT-STALE-CLUSTER
+X-Served-By: cache-fra-etou8220079-FRA
+X-Cache: HIT
+X-Cache-Hits: 0
+X-Timer: S1762609012.311664,VS0,VE7
+X-Fastly-Pre-Flight-Cache: MISS, HIT
+X-Fastly-Pre-Flight-Cache-Status: HIT-CLUSTER
+X-Cache-Age: 108
+X-Lb-Nocache: true
+Vary: X-BBC-Edge-Scheme,Accept-Encoding
+Alt-Svc: h3=":443";ma=86400,h3-29=":443";ma=86400,h3-27=":443";ma=86400
