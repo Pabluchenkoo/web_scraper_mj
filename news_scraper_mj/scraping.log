@@ -1,0 +1,155 @@
+2025-11-12 15:35:38 [scrapy.utils.log] INFO: Scrapy 2.13.3 started (bot: news_scraper)
+2025-11-12 15:35:38 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.0.2',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.3.0',
+ 'parsel': '1.10.0',
+ 'w3lib': '2.3.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.9.6 (default, Aug  8 2025, 19:06:38) - [Clang 17.0.0 '
+           '(clang-1700.3.19.1)]',
+ 'pyOpenSSL': '25.3.0 (OpenSSL 3.5.4 30 Sep 2025)',
+ 'cryptography': '46.0.3',
+ 'Platform': 'macOS-15.7-arm64-arm-64bit'}
+2025-11-12 15:35:38 [scrapy.addons] INFO: Enabled addons:
+[]
+2025-11-12 15:35:38 [py.warnings] WARNING: /Users/pablo/2025_2/mj/venv/lib/python3.9/site-packages/scrapy/utils/request.py:120: ScrapyDeprecationWarning: 'REQUEST_FINGERPRINTER_IMPLEMENTATION' is a deprecated setting.
+It will be removed in a future version of Scrapy.
+  return cls(crawler)
+
+2025-11-12 15:35:38 [scrapy.extensions.telnet] INFO: Telnet Password: a3037da1c6be29d8
+2025-11-12 15:35:38 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.feedexport.FeedExporter',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.throttle.AutoThrottle']
+2025-11-12 15:35:38 [scrapy.crawler] INFO: Overridden settings:
+{'AUTOTHROTTLE_ENABLED': True,
+ 'AUTOTHROTTLE_MAX_DELAY': 10,
+ 'AUTOTHROTTLE_START_DELAY': 2,
+ 'AUTOTHROTTLE_TARGET_CONCURRENCY': 2.0,
+ 'BOT_NAME': 'news_scraper',
+ 'CONCURRENT_REQUESTS': 8,
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 4,
+ 'COOKIES_ENABLED': False,
+ 'DOWNLOAD_DELAY': 2,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'HTTPCACHE_ENABLED': True,
+ 'HTTPCACHE_EXPIRATION_SECS': 86400,
+ 'HTTPCACHE_IGNORE_HTTP_CODES': [500, 502, 503, 504, 400, 403, 404, 408],
+ 'LOG_FILE': 'scraping.log',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'news_scraper_mj.spiders',
+ 'REQUEST_FINGERPRINTER_IMPLEMENTATION': '2.7',
+ 'RETRY_TIMES': 3,
+ 'SPIDER_MODULES': ['news_scraper_mj.spiders'],
+ 'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+               '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
+2025-11-12 15:35:38 [py.warnings] WARNING: /Users/pablo/2025_2/mj/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+2025-11-12 15:35:38 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats',
+ 'scrapy.downloadermiddlewares.httpcache.HttpCacheMiddleware']
+2025-11-12 15:35:38 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2025-11-12 15:35:38 [scrapy.middleware] INFO: Enabled item pipelines:
+[]
+2025-11-12 15:35:38 [scrapy.core.engine] INFO: Spider opened
+2025-11-12 15:35:38 [py.warnings] WARNING: /Users/pablo/2025_2/mj/venv/lib/python3.9/site-packages/scrapy/core/spidermw.py:433: ScrapyDeprecationWarning: news_scraper_mj.spiders.news_spider.NewsSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  warn(
+
+2025-11-12 15:35:38 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2025-11-12 15:35:38 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2025-11-12 15:35:38 [news_spider] INFO: Parsing search results from El Tiempo for term: Sanción Propia
+2025-11-12 15:35:38 [news_spider] INFO: Response status: 200, URL: https://www.eltiempo.com/buscar/?q=Sanci%C3%B3n-Propia&sort_search=&categories_ids_or=&multiFields=&articleTypes=especial_modular%2Cespecial-tipo-d%2Cdefault%2Cgallery%2Cvideo_detail%2Cplay_video_detail%2Cpremium%2Copinion%2Cobituario%2Ccarta%2Cpodcast%2Ceditorial%2Cforo%2Ccaricatura%2Cinfografia&from=&until=
+2025-11-12 15:35:38 [news_spider] INFO: Found 20 article links from El Tiempo
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/justicia/jep-colombia/los-recursos-para-cumplir-las-sanciones-no-han-sido-asignados-en-el-presupuesto-contraloria-alerta-sobre-desfinanciacion-de-la-jep-3485487
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title='Los recursos para cumplir las sanciones no han sido asignados en el Presupuesto, paragraphs=11, date=2025-08-28T07:47:16-05:00, sample=['A dos semanas de que la JEP emita su primera e histórica sanción, la Contraloría alertó sobre un des', 'EL TIEMPO conoció que el presidente de la JEP, Alejandro Ramelli, habló directamente con el contralo', 'De acuerdo con el informe de los tres delegados que asistieron, “los recursos necesarios, más de 500']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title='Los recursos para cumplir las sanciones no han si, title_has_term=False, snippets=0, date=2025-08-28T07:47:16-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: A dos semanas de que la JEP emita su primera e histórica sanción, la Contraloría alertó sobre un des EL TIEMPO conoció que el presidente de la JEP, Alejandro Ramelli, habló directamente con el contral
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/cultura/musica-y-libros/anddy-caicedo-le-canta-al-amor-real-y-presenta-un-sencillo-cargado-de-fuerza-verdad-y-reflexion-3488165
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=Anddy Caicedo le canta al 'Amor Real' y presenta un sencillo cargado de fuerza, , paragraphs=5, date=2025-09-05T12:50:43-05:00, sample=['esta canción se convierte en un himno salsero al amor propio, invitando a los oyentes a repensar la ', '“Amor Real” es una salsa caleña con un toque setentero, que conecta con la esencia clásica del géner', 'sorprende en el coro incursionando en el freestyle, dando un estilo fresco pero manteniendo la ident']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=Anddy Caicedo le canta al 'Amor Real' y presenta u, title_has_term=False, snippets=0, date=2025-09-05T12:50:43-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: esta canción se convierte en un himno salsero al amor propio, invitando a los oyentes a repensar la  “Amor Real” es una salsa caleña con un toque setentero, que conecta con la esencia clásica del géne
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/politica/proceso-de-paz/onu-respalda-primeras-sentencias-de-la-jep-contra-ex-farc-por-casos-de-secuestro-son-fundamentales-para-materializar-la-aspiracion-de-justicia-3491290
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=ONU sobre primeras sentencias de la JEP contra ex-Farc por casos de secuestro: ‘, paragraphs=14, date=2025-09-16T17:25:29-05:00, sample=['El Sistema de Naciones Unidas en Colombia y la Misión de Verificación de la ONU expresaron este mart', ', tras la emisión de sus primeras sentencias contra los siete integrantes del último secretariado de', '“Las sentencias restaurativas son fundamentales para materializar la aspiración de justicia por part']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=ONU sobre primeras sentencias de la JEP contra ex-, title_has_term=False, snippets=0, date=2025-09-16T17:25:29-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: El Sistema de Naciones Unidas en Colombia y la Misión de Verificación de la ONU expresaron este mart , tras la emisión de sus primeras sentencias contra los siete integrantes del último secretariado d
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/colombia/barranquilla/el-caribe-busca-mayor-autonomia-radican-proyecto-de-ley-para-que-la-region-tenga-gobernador-propio-y-acceda-directamente-a-recursos-de-la-nacion-3491312
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=El Caribe busca mayor autonomía: radican proyecto de ley para que la región teng, paragraphs=18, date=2025-09-16T18:03:46-05:00, sample=['dio este martes un paso decisivo con la radicación en el', 'de un proyecto de ley orgánica, presentado con mensaje de urgencia por el Gobierno Nacional, los gob', 'La iniciativa, considerada un hito en la descentralización del país, busca otorgar autonomía polític']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=El Caribe busca mayor autonomía: radican proyecto , title_has_term=False, snippets=0, date=2025-09-16T18:03:46-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: dio este martes un paso decisivo con la radicación en el de un proyecto de ley orgánica, presentado con mensaje de urgencia por el Gobierno Nacional, los gob La iniciativa, considerada un hito en la d
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/justicia/jep-colombia/restricciones-a-la-libertad-participacion-politica-y-las-claves-de-la-sancion-de-8-anos-de-la-jep-a-los-ex-farc-3491320
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=Restricciones a la libertad, participación en política y las claves de la sanció, paragraphs=17, date=2025-09-16T19:40:33-05:00, sample=['Como estaba previsto en el Acuerdo de Paz entre el Gobierno colombiano y las extintas Farc, la prime', 'Uno de los puntos de debate de la sanción gira en torno a la participación en política, actividad qu', 'La JEP consideró que, una vez quede en firme la sentencia, podrán continuar ejerciendo sus derechos ']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=Restricciones a la libertad, participación en polí, title_has_term=False, snippets=2, date=2025-09-16T19:40:33-05:00
+2025-11-12 15:35:38 [news_spider] INFO: Date check for El Tiempo: date=2025-09-16T19:40:33-05:00, in_range=True, range=2025-09-15 to 2025-09-19
+2025-11-12 15:35:38 [news_spider] INFO: ✓ Yielding item from El Tiempo: Restricciones a la libertad, participación en polí
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/justicia/jep-colombia/asi-son-las-penas-diferenciadas-para-los-12-exmilitares-del-batallon-la-popa-por-135-falsos-positivos-en-valledupar-3491856
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=JEP condenó a 8 años a 12 exmilitares por 'falsos positivos' del Batallón La Pop, paragraphs=15, date=2025-09-18T10:57:18-05:00, sample=['Luego de imponer la máxima condena al antiguo secretariado de las Farc por secuestros cometidos dura', 'por 135 asesinatos y desapariciones forzadas presentadas como bajas en combate en', 'presidenta de la Sección de Reconocimiento de Verdad del Tribunal para la Paz, depositó la voluminos']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=JEP condenó a 8 años a 12 exmilitares por 'falsos , title_has_term=False, snippets=1, date=2025-09-18T10:57:18-05:00
+2025-11-12 15:35:38 [news_spider] INFO: Date check for El Tiempo: date=2025-09-18T10:57:18-05:00, in_range=True, range=2025-09-15 to 2025-09-19
+2025-11-12 15:35:38 [news_spider] INFO: ✓ Yielding item from El Tiempo: JEP condenó a 8 años a 12 exmilitares por 'falsos 
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/politica/proceso-de-paz/onu-pide-medidas-urgentes-para-blindar-elecciones-y-senalo-que-progresos-en-la-paz-total-siguen-siendo-modestos-3496405
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=ONU pide medidas urgentes para blindar elecciones y señaló que progresos en la ‘, paragraphs=22, date=2025-10-02T21:29:42-05:00, sample=['Con un llamado para que el Gobierno adopte todas las medidas necesarias para garantizar unas eleccio', ', António Guterres. El documento abarca el período comprendido entre el 27 de junio y el 26 de septi', 'El informe será presentado este viernes por el recién nombrado representante especial del Secretario']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=ONU pide medidas urgentes para blindar elecciones , title_has_term=False, snippets=0, date=2025-10-02T21:29:42-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: Con un llamado para que el Gobierno adopte todas las medidas necesarias para garantizar unas eleccio , António Guterres. El documento abarca el período comprendido entre el 27 de junio y el 26 de sept
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/bogota/bogota-y-la-primera-sentencia-de-la-jep-como-cumplir-con-lo-ordenado-3496680
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=Opinión: Bogotá y la primera sentencia de la JEP: ¿cómo cumplir con lo ordenado?, paragraphs=16, date=2025-10-03T16:34:32-05:00, sample=['“Esta sentencia no borra el sufrimiento, pero es un acto de reconocimiento. Es la voz que reconoce a', 'Así empieza la presentación de la primera sentencia dictada por la', 'por los delitos de secuestro y otros crímenes cometidos en el marco del conflicto armado. Esta sente']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=Opinión: Bogotá y la primera sentencia de la JEP: , title_has_term=False, snippets=0, date=2025-10-03T16:34:32-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: “Esta sentencia no borra el sufrimiento, pero es un acto de reconocimiento. Es la voz que reconoce a Así empieza la presentación de la primera sentencia dictada por la por los delitos de secuestro y o
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/justicia/rodrigo-londono-pide-a-la-onu-verificar-las-sanciones-propias-impuestas-por-la-jep-no-nos-puede-faltar-el-apoyo-internacional-3505687
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=Rodrigo Londoño pide a la ONU verificar las sanciones propias impuestas por la J, paragraphs=11, date=2025-11-03T21:22:42-05:00, sample=['El presidente del Partido Comunes y firmante del Acuerdo de Paz,', ', envió una carta al presidente Gustavo Petro solicitando que', 'para que se modifique su decisión de no renovar la verificación de las sanciones restaurativas que i']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=Rodrigo Londoño pide a la ONU verificar las sancio, title_has_term=False, snippets=0, date=2025-11-03T21:22:42-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: El presidente del Partido Comunes y firmante del Acuerdo de Paz, , envió una carta al presidente Gustavo Petro solicitando que para que se modifique su decisión de no renovar la verificación de las sa
+2025-11-12 15:35:38 [news_spider] INFO: Parsing article from El Tiempo: https://www.eltiempo.com/politica/proceso-de-paz/onu-derechos-humanos-colaborara-en-la-implementacion-y-cumplimiento-de-las-sanciones-propias-de-la-jep-3506626
+2025-11-12 15:35:38 [news_spider] INFO: Extracted from El Tiempo: title=ONU Derechos Humanos colaborará en la implementación y cumplimiento de las sanci, paragraphs=12, date=2025-11-06T14:24:51-05:00, sample=['Seis días después de sufrir un revés en el Consejo de Seguridad de las Naciones Unidas, en Nueva Yor', 'recibió un espaldarazo del Sistema de las Naciones Unidas en Colombia.', 'En un comunicado oficial, el Equipo de País de la ONU anunció que la Oficina del Alto Comisionado de']
+2025-11-12 15:35:38 [news_spider] INFO: Article from El Tiempo: title=ONU Derechos Humanos colaborará en la implementaci, title_has_term=False, snippets=0, date=2025-11-06T14:24:51-05:00
+2025-11-12 15:35:38 [news_spider] INFO: ✗ No snippets found containing "Sanción Propia" in article from El Tiempo. Sample text: Seis días después de sufrir un revés en el Consejo de Seguridad de las Naciones Unidas, en Nueva Yor recibió un espaldarazo del Sistema de las Naciones Unidas en Colombia. En un comunicado oficial, el
+2025-11-12 15:35:38 [scrapy.core.engine] INFO: Closing spider (finished)
+2025-11-12 15:35:38 [scrapy.extensions.feedexport] INFO: Stored json feed (2 items) in: output/articles_2025-11-12T14-35-38+00-00.json
+2025-11-12 15:35:38 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 8372,
+ 'downloader/request_count': 11,
+ 'downloader/request_method_count/GET': 11,
+ 'downloader/response_bytes': 759816,
+ 'downloader/response_count': 11,
+ 'downloader/response_status_count/200': 11,
+ 'elapsed_time_seconds': 0.331048,
+ 'feedexport/success_count/FileFeedStorage': 1,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2025, 11, 12, 14, 35, 38, 915431, tzinfo=datetime.timezone.utc),
+ 'httpcache/hit': 11,
+ 'httpcompression/response_bytes': 2799984,
+ 'httpcompression/response_count': 11,
+ 'item_scraped_count': 2,
+ 'items_per_minute': None,
+ 'log_count/INFO': 56,
+ 'log_count/WARNING': 3,
+ 'memusage/max': 59457536,
+ 'memusage/startup': 59457536,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': None,
+ 'scheduler/dequeued': 11,
+ 'scheduler/dequeued/memory': 11,
+ 'scheduler/enqueued': 11,
+ 'scheduler/enqueued/memory': 11,
+ 'start_time': datetime.datetime(2025, 11, 12, 14, 35, 38, 584383, tzinfo=datetime.timezone.utc)}
+2025-11-12 15:35:38 [scrapy.core.engine] INFO: Spider closed (finished)

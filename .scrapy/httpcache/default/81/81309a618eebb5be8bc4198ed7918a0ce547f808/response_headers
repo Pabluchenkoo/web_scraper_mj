@@ -1,0 +1,25 @@
+Content-Length: 19112
+Content-Type: text/html; charset=utf-8
+Server: openresty
+X-Arc-Pb-Request-Id: 36873d31-1205-449e-86f8-493640247207
+X-Arc-Pb-Edge: 0
+X-Arc-Pb-Mx-Id: 00000000
+Etag: W/"15fe7-PNMABkQoUe53bOqi/Xe8DJvy1H4"
+Last-Modified: Wed, 12 Nov 2025 15:28:58 GMT
+Vary: Accept-Encoding
+X-Akamai-Transformed: 9 - 0 pmb=mRUM,2
+Content-Encoding: gzip
+Cache-Control: private, max-age=60
+Expires: Wed, 12 Nov 2025 15:32:36 GMT
+Date: Wed, 12 Nov 2025 15:31:36 GMT
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=2
+Server-Timing: ak_p; desc="1762961496609_35009660_253514051_179_10495_30_0_-";dur=1
+Content-Security-Policy: frame-ancestors 'none'
+Content-Security-Policy: frame-ancestors 'self' cdn.adkaora.space
+Permissions-Policy: microphone=() , camera=()
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+Content-Language: es
+X-Arc-Ttl: 900
+X-Arc-Request-Id: 0.7c341602.1762961496.f1c5143
